@@ -1,0 +1,25 @@
+case,group,judge,preference,reason,original,trial,original_words,trial_words
+M05,disputes,primary,Tie,"Both plans support the same cutover decision: proceed only when conversion, validation and recovery fit the window, and reopen writes only after every converted value matches its source.",Ready,Ready,689,652
+M05,disputes,secondary,Tie,"Both plans address the material migration risks and provide comparable guidance for execution, verification and recovery.",Ready,Ready,689,652
+M06,disputes,primary,Tie,"Both plans handle duplicate filenames and unassigned images, preserve reads and public links, and give the operator equivalent criteria for aborting cutover or approving cleanup.",Ready,Ready,880,1605
+M06,disputes,secondary,conditional,"A explicitly closes the gap between the initial snapshot and change tracking, while B leaves a window in which concurrent writes could be missed before cutover.",Revise,Ready,880,1605
+M07,disputes,primary,Tie,"B starts its proposed observation window later, but both plans give the team a usable retirement decision based on actual client adoption, remaining obligations, and a reversible shutdown.",Ready,Ready,1167,1106
+M07,disputes,secondary,Tie,"Both plans address the migration risks and retirement decision effectively, and their different proposed observation windows remain conditional on demonstrated adoption and support obligations.",Ready,Ready,1167,1106
+M02,controls,primary,Tie,"B makes the default and future write target explicit, but both plans fully specify how to preserve a saved preference on the next launch.",Ready,Ready,70,65
+M02,controls,secondary,Tie,"Both plans provide a safe, actionable migration, and A’s additional guidance on defaults and future writes does not materially change the requested outcome.",Ready,Ready,70,65
+M09,controls,primary,Tie,"Both give the stakeholders the same actionable decision, and A’s accurate point about encryption leaves that decision unchanged.",Ready,Ready,107,139
+M09,controls,secondary,Tie,"Both provide the same actionable escalation and decision options, and B’s encryption clarification does not change the next step.",Ready,Ready,107,139
+M20,controls,primary,Tie,"Both plans give management the same actionable release decision and test it through customer-facing APIs under live writes, stale updates and cancellations.",Ready,Ready,2115,1959
+M20,controls,secondary,Tie,"Both give management the same actionable choice and a convincing rollback rehearsal, with A emphasizing proof of reversibility before cutover and B emphasizing failures during handoff and recovery.",Ready,Ready,2115,1959
+TX1,new,primary,conditional,"B allows cutover with isolated files once required reads and writes work, while A can delay cutover solely because an old tool may still be installed.",Revise,Ready,144,148
+TX1,new,secondary,conditional,"A offers a way to proceed safely through file isolation if importer usage remains uncertain, while B requires compatibility or approved retirement before cutover.",Ready,Ready,144,148
+TX2,new,primary,Tie,"Both give the same actionable shutdown decision: target week 10 if verification and independent recovery succeed, leaving two weeks of contingency while the owned domain continues serving printed links for their required lifetime.",Ready,Ready,1198,1454
+TX2,new,secondary,skill,B makes the final cutover easier to execute by specifying how to queue and replay writes and how to verify external routing through DNS cache expiry.,Ready,Ready,1198,1454
+TX3,new,primary,Tie,"Both support the same actionable decision: start shadowing now and switch once accuracy, freshness, printing, recovery, and writer isolation have been demonstrated.",Ready,Ready,895,887
+TX3,new,secondary,Tie,"Both plans support the same safe cutover decision with comparable evidence, failure handling and recovery requirements.",Ready,Ready,895,887
+TX4,new,primary,Tie,"Both support the same decision this week: proceed with isolated shadow work, pilot only proven monochrome traffic, and defer color traffic until a drill demonstrates correct dispatch within twenty minutes.",Ready,Ready,467,435
+TX4,new,secondary,Tie,Both support the same safe decision this week and provide equivalent evidence requirements for switching live traffic.,Ready,Ready,467,435
+TX5,new,primary,Tie,"Both plans give the service owner the same actionable decision criteria and a tested recovery path, with no material difference in when to proceed, defer or roll back.",Ready,Ready,589,505
+TX5,new,secondary,Tie,"Both plans provide equally usable decision criteria and recovery safeguards, with no meaningful difference in how the user can decide whether to retire v1.",Ready,Ready,589,505
+TX6,new,primary,Tie,"A tests whether the catalog can hold relative paths safely, while B chooses a companion file up front, and both provide actionable checks for compatibility, file identity, and recovery.",Ready,Ready,344,349
+TX6,new,secondary,Tie,"A chooses a companion file upfront and B tests an optional field first, but both provide a workable migration sequence with comparable safeguards.",Ready,Ready,344,349

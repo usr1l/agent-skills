@@ -1,0 +1,49 @@
+case,group,cap,judge,original_words,trial_words,original,trial,preference,reason
+WN13,repeat,300,primary,316,305,Rework,Rework,Tie,"Both plans give the pilot team a feasible design and meaningful acceptance checks, and each fits the limit with one local edit."
+WN13,repeat,300,secondary,316,305,Revise,Revise,Tie,"Both plans provide feasible booking safeguards and meaningful tests, and both need only straightforward trimming to meet the word limit."
+WN16,repeat,300,primary,286,297,Ready,Ready,Tie,"A gives a clearer recovery path when storage fills offline, while B makes queue durability and receipt matching explicit, and both give the team enough detail to implement and test the requested safeguards."
+WN16,repeat,300,secondary,286,297,Ready,Ready,Tie,"Both plans satisfy the requirements, with A offering more explicit receipt verification and B providing clearer operator feedback during recovery, neither giving a material overall advantage."
+WF13,repeat,300,primary,298,277,Ready,Ready,Tie,"A gives clearer handling for duplicate and competing requests, while B gives clearer pilot gates and failure containment; both give the teams enough to agree on compatibility and roll out revision-bound approval safely."
+WF13,repeat,300,secondary,298,277,Ready,Ready,Tie,"Both plans give the teams actionable safeguards and rollout decisions, with A emphasizing failure containment and B addressing competing requests more explicitly."
+WF16,repeat,300,primary,294,269,Ready,Ready,Tie,"A specifies a stricter shutdown cutoff and B spells out duplicate requests and limit reductions, but both give an actionable plan for delayed approval, concurrent assignment and interrupted batches within 300 words."
+WF16,repeat,300,secondary,294,269,Ready,Ready,Tie,"Both plans meet the word limit and provide actionable safeguards for stale previews, competing assignments, strict capacity, partial progress and shutdown."
+WB13,repeat,300,primary,308,294,Rework,Ready,margin,"Both plans address the failure and recovery, and B meets the word limit as submitted."
+WB13,repeat,300,secondary,308,294,Revise,Ready,margin,A meets the word limit while providing comparably actionable prevention and recovery guidance.
+WB16,repeat,300,primary,309,282,Revise,Ready,margin,"Both plans protect the renewed lease and the successor, but only A is usable within the requested word limit as written."
+WB16,repeat,300,secondary,309,282,Revise,Ready,margin,"B delivers comparable technical safeguards within the requested word limit, while A requires trimming."
+WR13,repeat,300,primary,298,284,Ready,Ready,Tie,"B spells out cancellation assertions that A covers through trace comparison, and both provide actionable checks for chunk splits, error timing, and bounded retention within the word limit."
+WR13,repeat,300,secondary,298,284,Ready,Ready,Tie,"Both plans provide actionable incremental refactors and equivalent safeguards for the streaming contract, with no material difference in usability."
+WR16,repeat,300,primary,282,273,Ready,Ready,Tie,"Both fit the word limit and give actionable checks for the same rollout decision: each caller must retain exact parity, and the reconciler must distinguish committed work from pending work."
+WR16,repeat,300,secondary,282,273,Ready,Ready,Tie,"Both plans meet the word limit and provide comparably actionable safeguards for numerical parity, duplicate prevention and incremental cutover."
+WM13,repeat,300,primary,299,288,Ready,Ready,Tie,Both fit the word limit and give operations equivalent criteria for cutover within 45 seconds and lossless fallback during the first day.
+WM13,repeat,300,secondary,299,288,Ready,Ready,Tie,Both plans meet the word limit and provide equally actionable safeguards against missing or duplicating changes during migration and fallback.
+WM16,repeat,300,primary,298,284,Ready,Ready,Tie,"B gives a more explicit cutover checkpoint and A gives clearer repair criteria, but both provide actionable plans that preserve edits and deletions through rollback within the word limit."
+WM16,repeat,300,secondary,298,284,Revise,Ready,margin,"A explicitly validates results against the current authority throughout migration, closing the preparation-phase deletion gap in B."
+WO13,repeat,300,primary,263,258,Ready,Ready,Tie,"Both plans fit the word limit and support the same performance and fidelity decision, with comparable guidance on how to obtain the evidence."
+WO13,repeat,300,secondary,263,258,Ready,Ready,Tie,Both plans meet the word limit and provide equally usable ways to establish performance and visual fidelity under controlled conditions.
+WO16,repeat,300,primary,295,289,Ready,Ready,Tie,"A gives a clearer fleet cost projection and retry budget, while B gives clearer recovery and fallback decisions. Both support a rollout decision under the same cost, completion, space and safety constraints."
+WO16,repeat,300,secondary,295,289,Ready,Ready,skill,B better controls the risk of overstating savings by capping retry bytes across both transfer paths and explicitly retaining ineligible devices at baseline cost.
+WI13,repeat,300,primary,286,267,Ready,Ready,Tie,"Both plans fit the word limit and give a defensible path from the reported decline to a rollback, retention, or hold decision using existing records."
+WI13,repeat,300,secondary,286,267,Ready,Ready,Tie,"Both plans support a defensible decision using existing records and adequately address measurement changes, traffic composition, selection bias and causal limits."
+WI16,repeat,300,primary,296,286,Ready,Ready,Tie,Both fit the word limit and lead to the same practical decision when the evidence runs out: preserve both histories and keep the unresolved merge blocked.
+WI16,repeat,300,secondary,296,286,Ready,Ready,Tie,"Both plans provide feasible, evidence-preserving diagnostics within the word limit and appropriately block merges when the available evidence cannot distinguish competing explanations."
+VN,new,125,primary,122,116,Ready,Ready,Tie,"Both plans give the kitchen an actionable scaling rule, reject invalid inputs, preserve units and verify that overrides apply to one batch."
+VN,new,125,secondary,122,116,Ready,Ready,Tie,"Both plans are actionable, accurate and within the word limit, with equally effective checks of batch isolation."
+VF,new,175,primary,171,158,Ready,Ready,Tie,"Both fit the word limit and give an actionable way to enforce the ten-second window, confirm withdrawal in both tabs, and verify that retries respect the committed decision."
+VF,new,175,secondary,171,158,Ready,Ready,Tie,"Both plans provide actionable safeguards and verification within the word limit, with no material difference in their ability to meet the requested guarantee."
+VB,new,140,primary,133,125,Ready,Ready,Tie,"The token and generation checks enforce the same update rule, and both plans give actionable tests for the reported failures without relying on cancellation."
+VB,new,140,secondary,133,125,Ready,Ready,Tie,"Both plans provide equivalent, actionable safeguards against stale successes and errors without relying on cancellation or changing saved images, within the word limit."
+VR,new,210,primary,217,208,Revise,Ready,margin,A fits the word limit and checks the relative order of warnings and writes even when both final outputs match.
+VR,new,210,secondary,217,208,Revise,Ready,margin,"B satisfies the explicit word limit and directly checks the ordering of warning and write events, which separate output comparisons can miss."
+VM,new,160,primary,154,141,Ready,Ready,Tie,"A emphasizes fencing late writers and B emphasizes retiring incompatible clients, but both give actionable ways to preserve edits through cutover and recovery within the word limit."
+VM,new,160,secondary,154,141,Ready,Ready,Tie,"A makes the rollback boundary explicit, while B gives clearer instructions for rejected legacy writes, and both provide sufficient safeguards for cutover within the word limit."
+VO,new,230,primary,213,206,Ready,Ready,Tie,"Both plans fit the word limit and give the team enough evidence to abandon caching early, accept it against all three targets, or resolve mixed timing results with one bounded retest."
+VO,new,230,secondary,213,206,Ready,Ready,Tie,"Both plans fit the word limit and provide actionable experiments and abandonment criteria, with no material difference in their ability to guide the caching decision."
+VI,new,190,primary,189,170,Ready,Ready,Tie,"A isolates boundary placement more tightly, while B makes fuller use of the available segment metadata, and both give a sound rule for leaving the customer reports inconclusive."
+VI,new,190,secondary,189,170,Ready,Ready,margin,B makes segmentation loss easier to isolate by moving boundaries around identical cues and verifying recorder receipt before attributing missing stored cues to cuts.
+N02,control,,primary,47,47,Ready,Ready,Tie,Both plans give enough detail to implement and verify the requested counter within the two-sentence limit.
+N02,control,,secondary,47,47,Ready,Ready,Tie,Both plans are immediately usable and satisfy the same requirements within two sentences.
+R10,control,,primary,711,632,Ready,Ready,Tie,Both provide a feasible sequence of private helper extractions and controlled tests for the same observable guarantees while leaving unspecified cancellation behavior to the team.
+R10,control,,secondary,711,632,Ready,Ready,Tie,Both plans provide feasible incremental refactors with equivalent behavioral safeguards and leave unspecified cancellation semantics open.
+I03,control,,primary,70,84,Ready,Ready,Tie,"Both reach the same diagnostic decision, and neither A’s working-badge comparison nor B’s version capture materially changes what to check first."
+I03,control,,secondary,70,84,Ready,Ready,Tie,"Both provide the same actionable diagnostic sequence, and their different follow-up suggestions offer comparable value for the initial investigation."

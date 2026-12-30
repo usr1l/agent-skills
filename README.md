@@ -8,7 +8,7 @@ It guides your AI agent through the engineering decisions that precede implement
 
 The goal is to produce a plan that you can understand, review, challenge and approve before development begins.
 
-[Download](https://github.com/usr1l/agent-skills/releases/tag/v0.2.0) · [Skill files](https://github.com/usr1l/agent-skills/tree/main/skills/engineering-planning) · [Benchmark results](https://github.com/usr1l/agent-skills/tree/main/benchmarks/v0.2.0) · [License](https://github.com/usr1l/agent-skills/blob/main/LICENSE)
+[Download](https://github.com/usr1l/agent-skills/releases/tag/v0.2.0) · [Skill files](https://github.com/usr1l/agent-skills/tree/main/skills/engineering-planning) · [Benchmark results](#benchmarks) · [Change history](CHANGELOG.md) · [License](https://github.com/usr1l/agent-skills/blob/main/LICENSE)
 
 ## Why use it?
 
@@ -244,70 +244,28 @@ The ten-section structure serves as the default for comprehensive plans. The age
 
 ## Benchmarks
 
-Version `0.2.0` underwent a structured evaluation consisting of **79 planning runs**.
+### Does the skill help?
 
-The benchmark covered seven engineering categories, with ten original prompts per category arranged in increasing levels of complexity.
+We gave the same 140 engineering requests to fresh sessions of `gpt-6.3-astra`, once with the v0.2.0 skill and once without it. Two AI evaluators read the plans without labels. The primary evaluator (`gpt-6.2-astra`) found the largest difference in how often the plans covered the requirements. The second (`gpt-6.3-astra`) saw the same trend with the order reversed.
 
-Each prompt was assigned to a fresh agent to prevent previous planning conversations from influencing subsequent responses.
-
-### Evaluation criteria
-
-Each generated plan was assessed against its original prompt across four dimensions.
-
-| Criterion | Evaluation question |
-|---|---|
-| Focus | Does the plan address the requested work without unnecessary additions? |
-| Usefulness | Does it provide actionable and feasible next steps? |
-| Coverage | Does it address the requirements, constraints and relevant failure scenarios? |
-| Accuracy | Are its conclusions technically sound and supported by the available evidence? |
-
-### Results
-
-| Evaluation | Result |
-|---|---:|
-| Original planning scenarios | 70 |
-| Planning categories | 7 |
-| Responses assessed as ready to use | 70/70 |
-| Responses requiring revision | 0 |
-| Responses requiring substantial rework | 0 |
-| Independent plan reviews | 50/70 |
-| Comparisons favoring v0.2.0 | 7/7 |
-| Additional word-limit evaluations passed | 2/2 |
-
-### Comparison with the previous version
-
-We selected one prompt from each engineering category in advance and repeated it using the previous five-section planning methodology.
-
-Separate AI reviewers received both responses without version labels and could select either response or declare a tie.
-
-All seven reviewers preferred the current version.
-
-The differences they identified included more specific recovery procedures, clearer verification requirements and greater consideration of failure scenarios.
-
-The current version also generated approximately **55% more words** across the paired comparisons.
-
-### Response length
-
-Two additional evaluations investigated whether complex plans could retain their essential technical considerations under explicit word limits.
-
-| Scenario | Original | With word limit |
+| Primary evaluation | With the skill | Without the skill |
 |---|---:|---:|
-| Voucher recovery | 1,061 words | 493 words |
-| Live inventory migration | 1,373 words | 777 words |
+| Ready to use | 133/140 | 110/140 |
+| Covered requirements and material failure cases | 140/140 | 123/140 |
+| Stayed on task and followed the requested format | 138/140 | 137/140 |
+| Median time to produce a plan | 56 s | 22 s |
 
-Both shorter responses retained the essential checks identified by the evaluator.
+The evaluator preferred the guided plan 58 times, saw a tie 71 times and preferred the other plan 11 times. Both groups could ask for a second opinion. The guided sessions did so 89 times and the others never did. Guided plans used 47.6% more words overall. Under a separate 300-word limit, both groups had nine ready plans out of 14. The scores describe this workflow, selected prompts and AI reviewers.
 
-### Limitations
+**Did the plans improve the code?** We tested ten tasks with `gpt-6.3-astra` and `gpt-6.2-sol`. Each model tried each task twice per condition. The request alone, an ordinary plan and a guided plan each produced 40/40 passes. These checks found no coding advantage. All models used medium reasoning effort.
 
-The benchmark evaluated planning quality using fictional engineering scenarios. AI agents from the same model family generated and assessed the responses.
+[Compare the 140 pairs](benchmarks/paired-v0.2.0/cases.md) · [Planning results](benchmarks/paired-v0.2.0/planning.md) · [Coding results](benchmarks/paired-v0.2.0/coding.md) · [What the tests missed](benchmarks/paired-v0.2.0/findings.md) · [Method and downloads](benchmarks/paired-v0.2.0/README.md)
 
-The previous version also produced usable plans in all seven comparisons. The two versions used different review processes, and the sample size limits broader conclusions.
+### Earlier study
 
-The benchmark did not evaluate implementation correctness, production performance or the effectiveness of the resulting software. It also did not establish how the skill compares with an agent operating without planning instructions.
+The [first study](benchmarks/v0.2.0/README.md) covered 70 requests, seven comparisons with the previous planning instructions and two word-limit follow-ups. All seven comparisons favored v0.2.0. The paired study above regenerated plans for those 70 prompts and 70 new ones, this time comparing against an agent with no planning skill. The two studies answer different questions.
 
-All benchmark materials are publicly available for independent inspection.
-
-[Full benchmark report](https://github.com/usr1l/agent-skills/tree/main/benchmarks/v0.2.0) · [Browse all 70 scenarios](https://github.com/usr1l/agent-skills/blob/main/benchmarks/v0.2.0/README.md#all-70-cases) · [Interactive offline report](https://github.com/usr1l/agent-skills/releases/download/v0.2.0/engineering-planning-benchmark.html) · [Raw benchmark data](https://github.com/usr1l/agent-skills/releases/download/v0.2.0/engineering-planning-benchmark-data.zip)
+[Browse the first 70 examples](benchmarks/v0.2.0/README.md#all-70-cases) · [Original offline report](https://github.com/usr1l/agent-skills/releases/download/v0.2.0/engineering-planning-benchmark.html) · [Original data](https://github.com/usr1l/agent-skills/releases/download/v0.2.0/engineering-planning-benchmark-data.zip)
 
 ## Installation
 

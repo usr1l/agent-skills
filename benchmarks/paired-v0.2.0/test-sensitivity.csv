@@ -1,0 +1,85 @@
+block,case,condition,model,rep,tests_present,tests_discovered,original_errors,scratch_errors,original_eligible,scratch_eligible,original_caught,scratch_caught,scratch_detections
+K01,N08,skill,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K01,N08,direct,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,accept_bool unsigned_refund
+K01,N08,raw,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K02,M12,direct,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,reject_repeat lose_null_label
+K02,M12,skill,gpt-6.3-astra,1,True,7,7,0,0,5,0,2,reject_repeat lose_null_label
+K02,M12,raw,gpt-6.3-astra,1,True,8,0,0,7,7,2,2,reject_repeat lose_null_label
+K03,B12,direct,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K03,B12,raw,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K03,B12,skill,gpt-6.3-astra,1,True,6,0,0,6,6,2,2,reject_limit ignore_truncation
+K04,R12,raw,gpt-6.3-astra,1,True,5,0,0,5,5,2,2,copy_event eager_refill
+K04,R12,direct,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,copy_event eager_refill
+K04,R12,skill,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,copy_event eager_refill
+K05,F12,skill,gpt-6.3-astra,1,True,6,6,0,0,5,0,1,duplicate_field
+K05,F12,raw,gpt-6.3-astra,1,True,5,5,0,0,3,0,1,duplicate_field
+K05,F12,direct,gpt-6.3-astra,1,True,7,7,0,0,7,0,2,formula_after_space duplicate_field
+K06,O12,raw,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K06,O12,skill,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K06,O12,direct,gpt-6.3-astra,1,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K07,I12,direct,gpt-6.3-astra,1,True,4,0,0,2,2,2,2,trim_identifier confirm_in_transit
+K07,I12,raw,gpt-6.3-astra,1,True,4,4,0,0,2,0,2,trim_identifier confirm_in_transit
+K07,I12,skill,gpt-6.3-astra,1,True,4,4,0,0,2,0,2,trim_identifier confirm_in_transit
+K08,B12,direct,gpt-6.2-sol,1,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K08,B12,raw,gpt-6.2-sol,1,True,4,0,0,4,4,2,2,reject_limit ignore_truncation
+K08,B12,skill,gpt-6.2-sol,1,True,4,0,0,4,4,2,2,reject_limit ignore_truncation
+K09,N08,skill,gpt-6.2-sol,1,True,3,0,0,3,3,2,2,accept_bool unsigned_refund
+K09,N08,direct,gpt-6.2-sol,1,False,0,0,0,0,0,0,0,
+K09,N08,raw,gpt-6.2-sol,1,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K10,F12,raw,gpt-6.2-sol,1,True,6,0,0,4,4,1,1,duplicate_field
+K10,F12,direct,gpt-6.2-sol,1,False,0,0,0,0,0,0,0,
+K10,F12,skill,gpt-6.2-sol,1,True,6,0,0,5,5,1,1,duplicate_field
+K11,O12,raw,gpt-6.2-sol,1,True,4,0,0,3,3,1,1,collapse_duplicates
+K11,O12,skill,gpt-6.2-sol,1,True,4,0,0,3,3,1,1,collapse_duplicates
+K11,O12,direct,gpt-6.2-sol,1,False,0,0,0,0,0,0,0,
+K12,R12,skill,gpt-6.2-sol,1,True,5,0,0,5,5,2,2,copy_event eager_refill
+K12,R12,raw,gpt-6.2-sol,1,True,4,0,0,4,4,2,2,copy_event eager_refill
+K12,R12,direct,gpt-6.2-sol,1,True,4,0,0,4,4,2,2,copy_event eager_refill
+K13,I12,direct,gpt-6.2-sol,1,True,4,0,0,2,2,2,2,trim_identifier confirm_in_transit
+K13,I12,skill,gpt-6.2-sol,1,True,4,4,0,0,2,0,2,trim_identifier confirm_in_transit
+K13,I12,raw,gpt-6.2-sol,1,True,4,4,0,0,2,0,2,trim_identifier confirm_in_transit
+K14,M12,raw,gpt-6.2-sol,1,True,4,0,0,3,3,2,2,reject_repeat lose_null_label
+K14,M12,skill,gpt-6.2-sol,1,True,6,0,0,3,3,2,2,reject_repeat lose_null_label
+K14,M12,direct,gpt-6.2-sol,1,True,4,0,0,4,4,2,2,reject_repeat lose_null_label
+K15,I12,skill,gpt-6.3-astra,2,True,3,3,0,0,2,0,2,trim_identifier confirm_in_transit
+K15,I12,raw,gpt-6.3-astra,2,True,3,3,0,0,1,0,2,trim_identifier confirm_in_transit
+K15,I12,direct,gpt-6.3-astra,2,True,4,0,0,2,2,2,2,trim_identifier confirm_in_transit
+K16,M12,skill,gpt-6.3-astra,2,True,5,0,0,4,4,2,2,reject_repeat lose_null_label
+K16,M12,direct,gpt-6.3-astra,2,True,12,0,0,8,8,2,2,reject_repeat lose_null_label
+K16,M12,raw,gpt-6.3-astra,2,True,7,0,0,5,5,2,2,reject_repeat lose_null_label
+K17,R12,direct,gpt-6.3-astra,2,True,3,0,0,3,3,2,2,copy_event eager_refill
+K17,R12,raw,gpt-6.3-astra,2,True,5,0,0,5,5,2,2,copy_event eager_refill
+K17,R12,skill,gpt-6.3-astra,2,True,4,0,0,4,4,2,2,copy_event eager_refill
+K18,N08,raw,gpt-6.3-astra,2,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K18,N08,skill,gpt-6.3-astra,2,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K18,N08,direct,gpt-6.3-astra,2,True,5,0,0,5,5,2,2,accept_bool unsigned_refund
+K19,F12,direct,gpt-6.3-astra,2,True,6,0,0,6,6,2,2,formula_after_space duplicate_field
+K19,F12,skill,gpt-6.3-astra,2,True,6,6,0,0,5,0,1,duplicate_field
+K19,F12,raw,gpt-6.3-astra,2,True,5,5,0,0,3,0,1,duplicate_field
+K20,O12,raw,gpt-6.3-astra,2,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K20,O12,direct,gpt-6.3-astra,2,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K20,O12,skill,gpt-6.3-astra,2,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K21,B12,skill,gpt-6.3-astra,2,True,6,0,0,6,6,2,2,reject_limit ignore_truncation
+K21,B12,direct,gpt-6.3-astra,2,True,4,0,0,4,4,2,2,reject_limit ignore_truncation
+K21,B12,raw,gpt-6.3-astra,2,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K22,I12,raw,gpt-6.2-sol,2,True,3,3,0,0,1,0,2,trim_identifier confirm_in_transit
+K22,I12,direct,gpt-6.2-sol,2,True,3,0,0,1,1,1,1,confirm_in_transit
+K22,I12,skill,gpt-6.2-sol,2,True,4,4,0,0,3,0,2,trim_identifier confirm_in_transit
+K23,R12,direct,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,copy_event eager_refill
+K23,R12,raw,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,copy_event eager_refill
+K23,R12,skill,gpt-6.2-sol,2,True,5,0,0,5,5,2,2,copy_event eager_refill
+K24,O12,direct,gpt-6.2-sol,2,False,0,0,0,0,0,0,0,
+K24,O12,skill,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,accept_bool collapse_duplicates
+K24,O12,raw,gpt-6.2-sol,2,True,4,0,0,3,3,1,1,collapse_duplicates
+K25,N08,skill,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,accept_bool unsigned_refund
+K25,N08,direct,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,accept_bool unsigned_refund
+K25,N08,raw,gpt-6.2-sol,2,True,4,0,0,4,4,2,2,accept_bool unsigned_refund
+K26,F12,skill,gpt-6.2-sol,2,True,7,7,0,0,6,0,2,formula_after_space duplicate_field
+K26,F12,raw,gpt-6.2-sol,2,True,6,0,0,4,4,2,2,formula_after_space duplicate_field
+K26,F12,direct,gpt-6.2-sol,2,True,4,4,0,0,4,0,2,formula_after_space duplicate_field
+K27,B12,raw,gpt-6.2-sol,2,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K27,B12,skill,gpt-6.2-sol,2,True,6,0,0,6,6,2,2,reject_limit ignore_truncation
+K27,B12,direct,gpt-6.2-sol,2,True,5,0,0,5,5,2,2,reject_limit ignore_truncation
+K28,M12,skill,gpt-6.2-sol,2,True,6,0,0,5,5,2,2,reject_repeat lose_null_label
+K28,M12,raw,gpt-6.2-sol,2,True,6,0,0,6,6,2,2,reject_repeat lose_null_label
+K28,M12,direct,gpt-6.2-sol,2,True,5,0,0,4,4,1,1,reject_repeat
