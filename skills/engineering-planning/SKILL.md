@@ -11,7 +11,7 @@ Identify the requested decision or deliverable. Answer questions about planning 
 
 Apply the user's instructions and corrections first, then applicable project guidance, the selected type references, shared planning defaults and finally engineering judgment. Resolve project templates relative to the file naming them. Resolve Markdown links relative to the file containing them. Flag unavailable evidence or guidance and continue where safe.
 
-Honor requests for different sections, order, scope, depth, audience or format. Keep overrides local to the request. Omitting a testing section changes the document only. It neither prohibits later tests nor authorizes running them. Require explicit user authorization to edit skill files, shared defaults or project instructions. If persistence or its target is unclear, ask for confirmation before editing.
+Honor requests for different sections, order, scope, depth, audience or format. For a maximum word count, aim about 10% below it and check the whole reply, including headings and list markers unless the user specifies otherwise. Keep overrides local to the request. Omitting a testing section changes the document only. It neither prohibits later tests nor authorizes running them. Require explicit user authorization to edit skill files, shared defaults or project instructions. If persistence or its target is unclear, ask for confirmation before editing.
 
 If requirements genuinely conflict after applying precedence, or ambiguity could lead to destructive action, pause the affected work immediately. Give the user the conflicting evidence, consequences and specific decision needed. Never silently drop a requirement or choose a destructive default. State reasonable, reversible assumptions for minor gaps.
 
