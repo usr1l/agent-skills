@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engineering-planning",
+  "version": "0.2.0",
+  "description": "Draft and review engineering plans using project evidence, seven specialized guides and verifiable implementation steps."
+}
